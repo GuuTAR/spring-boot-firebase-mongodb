@@ -1,0 +1,9 @@
+.git
+.gradle
+build/
+.idea
+.vscode
+*.iml
+
+src/main/resources/secrets.properties
+*.log
